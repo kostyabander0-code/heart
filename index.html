@@ -18,7 +18,7 @@ const tg = window.Telegram && window.Telegram.WebApp;
 if (tg) { tg.ready(); tg.expand(); }
 
 const c = document.getElementById("c"), x = c.getContext("2d");
-const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const calm = false; matchMedia("(prefers-reduced-motion: reduce)").matches;
 let W, H, S, P = [], start = performance.now();
 
 function build() {
